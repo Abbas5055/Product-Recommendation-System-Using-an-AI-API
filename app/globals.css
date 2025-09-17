@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{
+  --bg:#ffffff;
+  --muted:#6b7280;
+  --accent:#111827;
+}
+
+body{ background:var(--bg); color:var(--accent); }
+.container{ max-width:1100px; margin:0 auto; padding:24px; }
+.card { background: #fff; border:1px solid #e5e7eb; border-radius:12px; padding:12px; }

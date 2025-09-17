@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Apple iPhone 14",
+    "price": 799,
+    "brand": "Apple",
+    "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-14-select-202209?wid=470&hei=556&fmt=png-alpha&.v=1661026276546",
+    "link": "https://www.apple.com/iphone-14/"
+  },
+  {
+    "id": 2,
+    "name": "Apple iPhone 13",
+    "price": 699,
+    "brand": "Apple",
+    "image": "https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-13-select-2021?wid=470&hei=556&fmt=png-alpha&.v=1629908545000",
+    "link": "https://www.apple.com/iphone-13/"
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S21",
+    "price": 499,
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/in/galaxy-s21/gallery/in-galaxy-s21-5g-g991-sm-g991bzvfinu-368498651?$720_576_PNG$",
+    "link": "https://www.samsung.com/galaxy-s21/"
+  },
+  {
+    "id": 4,
+    "name": "Samsung Galaxy A54",
+    "price": 349,
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/in/galaxy-a54/gallery/in-galaxy-a54-5g-a546-438800-sm-a546elvdinu-530054673?$720_576_PNG$",
+    "link": "https://www.samsung.com/galaxy-a54/"
+  },
+  {
+    "id": 5,
+    "name": "Google Pixel 7a",
+    "price": 449,
+    "brand": "Google",
+    "image": "https://store.google.com/product/images/phone_pixel_7a_front_back.jpg",
+    "link": "https://store.google.com/product/pixel_7a"
+  },
+  {
+    "id": 6,
+    "name": "OnePlus Nord 2",
+    "price": 399,
+    "brand": "OnePlus",
+    "image": "https://image01.oneplus.net/ebp/202107/23/1-m00-01-02-rb8bwl-kbqgafjblxkakoflaaixsagp3ru469.png",
+    "link": "https://www.oneplus.com/nord-2"
+  },
+  {
+    "id": 7,
+    "name": "Xiaomi Redmi Note 12",
+    "price": 229,
+    "brand": "Xiaomi",
+    "image": "https://fdn2.gsmarena.com/vv/bigpic/xiaomi-redmi-note-12-pro-5g.jpg",
+    "link": "https://www.mi.com"
+  },
+  {
+    "id": 8,
+    "name": "Poco X5 Pro",
+    "price": 299,
+    "brand": "Xiaomi",
+    "image": "https://fdn2.gsmarena.com/vv/bigpic/poco-x5-pro.jpg",
+    "link": "https://www.po.co"
+  },
+  {
+    "id": 9,
+    "name": "Motorola G Power (2023)",
+    "price": 149,
+    "brand": "Motorola",
+    "image": "https://motorolaus.vtexassets.com/arquivos/ids/157434-800-auto?width=800&height=auto&aspect=true",
+    "link": "https://www.motorola.com"
+  },
+  {
+    "id": 10,
+    "name": "Nokia G22",
+    "price": 129,
+    "brand": "Nokia",
+    "image": "https://www.nokia.com/phones/sites/default/files/styles/product_gallery/public/nokia_g22-render-hero.png",
+    "link": "https://www.nokia.com"
+  },
+  {
+    "id": 11,
+    "name": "Samsung Galaxy S20 FE",
+    "price": 299,
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/levant/galaxy-s20/gallery/levant-galaxy-s20-fe-g780-sm-g780gzkdmea-368181982?$720_576_PNG$",
+    "link": "https://www.samsung.com"
+  },
+  {
+    "id": 12,
+    "name": "Google Pixel 6a",
+    "price": 349,
+    "brand": "Google",
+    "image": "https://store.google.com/product/images/phone_pixel_6a_front_back.jpg",
+    "link": "https://store.google.com"
+  },
+  {
+    "id": 13,
+    "name": "OnePlus 10R",
+    "price": 429,
+    "brand": "OnePlus",
+    "image": "https://image01.oneplus.net/ebp/202203/24/1-m00-14-7d-rb8bwl-329v0l8z3f8aazqaaceb0rjw6qg537_840_840.png",
+    "link": "https://www.oneplus.com"
+  },
+  {
+    "id": 14,
+    "name": "Samsung Galaxy M33",
+    "price": 199,
+    "brand": "Samsung",
+    "image": "https://images.samsung.com/is/image/samsung/p6pim/in/galaxy-m33/gallery/in-galaxy-m33-5g-m336-436493-sm-m336bzidinu-531083382?$720_576_PNG$",
+    "link": "https://www.samsung.com"
+  },
+  {
+    "id": 15,
+    "name": "Realme 11 Pro",
+    "price": 279,
+    "brand": "Realme",
+    "image": "https://www.realme.com/in/realme-11-pro/gallery.png",
+    "link": "https://www.realme.com"
+  },
+  {
+    "id": 16,
+    "name": "Vivo Y55s",
+    "price": 159,
+    "brand": "Vivo",
+    "image": "https://www.vivo.com/static/product/y55s/gallery.png",
+    "link": "https://www.vivo.com"
+  },
+  {
+    "id": 17,
+    "name": "Sony Xperia 10 IV",
+    "price": 429,
+    "brand": "Sony",
+    "image": "https://www.sony.com/image/xperia10iv.png",
+    "link": "https://www.sony.com"
+  },
+  {
+    "id": 18,
+    "name": "Huawei P50 Pocket",
+    "price": 899,
+    "brand": "Huawei",
+    "image": "https://consumer.huawei.com/content/dam/huawei-cbg-site/common/mkt/pdp/phones/p50-pocket/images/p50-pocket-kv.jpg",
+    "link": "https://www.huawei.com"
+  },
+  {
+    "id": 19,
+    "name": "Asus Zenfone 9",
+    "price": 599,
+    "brand": "Asus",
+    "image": "https://dlcdnwebimgs.asus.com/gain/zenfone9.png",
+    "link": "https://www.asus.com"
+  },
+  {
+    "id": 20,
+    "name": "LG K62",
+    "price": 129,
+    "brand": "LG",
+    "image": "https://www.lg.com/us/images/cell-phones/md07512328/feature-01.jpg",
+    "link": "https://www.lg.com"
+  }
+]
